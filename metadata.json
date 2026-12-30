@@ -1,0 +1,6 @@
+{
+  "name": "Apex Institute — AI College Enquiry Chatbot",
+  "description": "An AI-based college enquiry chatbot for students, parents, and visitors covering courses, admissions, fees, campus facilities, academics, and contact support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
